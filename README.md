@@ -86,7 +86,7 @@ This toolkit enables artists and creators to build **legally defensible document
 
 2. Clone this repository:
    ```bash
-   git clone https://github.com/yourusername/TJ_ComfyUI_HashRecorder.git
+   git clone https://github.com/TJ16th/TJ_ComfyUI_HashRecorder.git
    ```
 
 3. Install dependencies:
@@ -122,6 +122,14 @@ This toolkit enables artists and creators to build **legally defensible document
          ↓
   Complete audit trail with workflow JSON
 ```
+
+---
+
+## Workflow Example
+
+![Workflow Diagram](workflow.png)
+
+*Example workflow demonstrating the integration of all nodes for comprehensive copyright protection.*
 
 ---
 
@@ -315,7 +323,7 @@ AI生成コンテンツをめぐる現在の法的状況において：
 
 2. このリポジトリをクローン：
    ```bash
-   git clone https://github.com/yourusername/TJ_ComfyUI_HashRecorder.git
+   git clone https://github.com/TJ16th/TJ_ComfyUI_HashRecorder.git
    ```
 
 3. 依存関係をインストール：
@@ -351,6 +359,14 @@ AI生成コンテンツをめぐる現在の法的状況において：
          ↓
   ワークフローJSON付き完全監査証跡
 ```
+
+---
+
+## ワークフロー例
+
+![ワークフロー図](workflow.png)
+
+*包括的な著作権保護のためのすべてのノードの統合を示すワークフロー例。*
 
 ---
 
@@ -460,4 +476,4 @@ TJ16th
 
 ## Repository
 
-https://github.com/yourusername/TJ_ComfyUI_HashRecorder
+https://github.com/TJ16th/TJ_ComfyUI_HashRecorder
